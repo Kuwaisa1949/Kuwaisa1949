@@ -1,41 +1,41 @@
-# Hi there! 👋 I'm Kuwaisa Yaqoob
+# Kuwaisa Yaqoob
 
-### Applied Chemistry Student | Python Developer | Generative AI Enthusiast
+**Applied Chemistry Student | Generative AI Enthusiast**
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Science+%26+Technology;Building+with+Python;Learning+Generative+AI+%26+RAG;Turning+Ideas+into+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Exploring+Science+%26+Technology;Building+with+Python;Learning+Generative+AI+%26+RAG;Turning+Ideas+into+Projects)" alt="Typing SVG" /> \</p>
+Exploring the intersection of science, programming and technology.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Generative-AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative-AI-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Applied-Chemistry-008080?style=for-the-badge](https://img.shields.io/badge/Applied-Chemistry-008080?style=for-the-badge)" /> \</p>
+[GitHub](https://github.com/Kuwaisa1949) | [Repositories](https://github.com/Kuwaisa1949?tab=repositories)
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-I'm an Applied Chemistry student at the **University of Karachi**, passionate about exploring the intersection of science and technology.
+I'm an Applied Chemistry student at the University of Karachi, interested in programming, artificial intelligence and technology.
 
-I enjoy building Python applications, experimenting with Generative AI, and developing practical solutions through programming.
+I enjoy learning through practical projects and exploring how computational tools can solve real-world problems.
 
 - 🧪 Studying Applied Chemistry and Chemical Technology.
-- 🐍 Developing projects using Python.
-- 🤖 Exploring Generative AI and Retrieval-Augmented Generation (RAG).
-- 🗄️ Working with databases and vector search.
-- 💻 Building desktop applications and exploring backend development.
-- 📚 Continuously learning and improving through hands-on projects.
+- 🐍 Building applications using Python.
+- 🤖 Exploring Generative AI and RAG systems.
+- 🗄️ Working with databases, embeddings and semantic search.
+- 💻 Interested in automation and backend development.
+- 📚 Continuously learning through hands-on projects.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Technical Skills
 
 **Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Frameworks & Development**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat-square)
+![Tkinter](https://img.shields.io/badge/Tkinter-Python-blue?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -43,7 +43,7 @@ I enjoy building Python applications, experimenting with Generative AI, and deve
 
 **AI & Data Technologies**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-0A66C2?style=flat-square)
@@ -54,84 +54,68 @@ I enjoy building Python applications, experimenting with Generative AI, and deve
 
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
+---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-Here are some projects I've worked on:
+### 01. Library Management System
 
-### 1. 📚 Library Management System
+A Python application for managing book collections, categories and book searches.
 
-A Python-based library management application featuring book collections, categorization and search functionality.
+[View Repository →](https://github.com/Kuwaisa1949/Library_management_system)
 
-[View Repository](https://github.com/Kuwaisa1949/Library_management_system)
+### 02. PDF RAG Assistant
 
-### 2. 🤖 PDF RAG Assistant
-
-A Retrieval-Augmented Generation project that allows users to interact with PDF documents using AI and vector databases.
+An AI-powered application for interacting with PDF documents using Retrieval-Augmented Generation.
 
 **Technologies:** Python, Groq, Gemini Embeddings, Pinecone.
 
-[View Repository](https://github.com/Kuwaisa1949/PDF-RAG-Assistant)
+[View Repository →](https://github.com/Kuwaisa1949/PDF-RAG-Assistant)
 
-### 3. 🧠 MBTI Personality Project
+### 03. MBTI Personality Project
 
-A Python Tkinter application featuring a 40-question personality assessment, navigation controls and result history.
+A desktop-based personality assessment application developed using Python and Tkinter, featuring 40 questions and result history.
 
-[View Repository](https://github.com/Kuwaisa1949/MBTI-Project)
+[View Repository →](https://github.com/Kuwaisa1949/MBTI-Project)
 
-### 4. 📂 File Automation Tool
+### 04. File Automation Tool
 
-A Python automation project that organizes files into categories and generates structured CSV reports.
+A Python utility for organizing files into categories and generating CSV reports.
 
-[View Repository](https://github.com/Kuwaisa1949/File-Automation-Tool)
+[View Repository →](https://github.com/Kuwaisa1949/File-Automation-Tool)
 
-### 5. 🔎 Generative AI – RAG Assignment
+### 05. Generative AI – RAG Assignment
 
-An implementation of Retrieval-Augmented Generation concepts using embeddings, knowledge bases and vector databases.
+A practical implementation exploring knowledge bases, embeddings and vector databases.
 
-[View Repository](https://github.com/Kuwaisa1949/Assignment_2-rag-)
+[View Repository →](https://github.com/Kuwaisa1949/Assignment_2-rag-)
 
-### 6. 🗄️ Vector Database Experiments
+### 06. Vector Database Experiments
 
 Exploring embedding models and vector database technologies, including FAISS and Pinecone.
 
-[View Repository](https://github.com/Kuwaisa1949/Gen_AI-Assignment-01)
+[View Repository →](https://github.com/Kuwaisa1949/Gen_AI-Assignment-01)
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Kuwaisa1949&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Kuwaisa1949\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kuwaisa1949&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuwaisa1949\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Kuwaisa1949&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Kuwaisa1949\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-## 🌱 Currently Exploring
+## Currently Learning
 
 - Advanced Python Development
 - FastAPI and Backend Development
 - Generative AI Applications
 - Retrieval-Augmented Generation
-- Vector Databases and Semantic Search
-- Practical Software Development
+- Embeddings and Semantic Search
+- API Development and Testing
 
 ---
 
-## 🤝 Connect With Me
+## GitHub Statistics
 
-\<p align="left">   \<a href="[https://github.com/Kuwaisa1949](https://github.com/Kuwaisa1949)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kuwaisa1949&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuwaisa1949&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br/>
-&#x20; \<i>Learning, building, experimenting, and growing one project at a time. 🚀\</i>
-\</p>
+**Learning through curiosity. Building through practice.**
 
