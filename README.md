@@ -56,48 +56,6 @@ I enjoy learning through practical projects and exploring how computational tool
 
 ---
 
-## Featured Projects
-
-### 01. Library Management System
-
-A Python application for managing book collections, categories and book searches.
-
-[View Repository →](https://github.com/Kuwaisa1949/Library_management_system)
-
-### 02. PDF RAG Assistant
-
-An AI-powered application for interacting with PDF documents using Retrieval-Augmented Generation.
-
-**Technologies:** Python, Groq, Gemini Embeddings, Pinecone.
-
-[View Repository →](https://github.com/Kuwaisa1949/PDF-RAG-Assistant)
-
-### 03. MBTI Personality Project
-
-A desktop-based personality assessment application developed using Python and Tkinter, featuring 40 questions and result history.
-
-[View Repository →](https://github.com/Kuwaisa1949/MBTI-Project)
-
-### 04. File Automation Tool
-
-A Python utility for organizing files into categories and generating CSV reports.
-
-[View Repository →](https://github.com/Kuwaisa1949/File-Automation-Tool)
-
-### 05. Generative AI – RAG Assignment
-
-A practical implementation exploring knowledge bases, embeddings and vector databases.
-
-[View Repository →](https://github.com/Kuwaisa1949/Assignment_2-rag-)
-
-### 06. Vector Database Experiments
-
-Exploring embedding models and vector database technologies, including FAISS and Pinecone.
-
-[View Repository →](https://github.com/Kuwaisa1949/Gen_AI-Assignment-01)
-
----
-
 ## Currently Learning
 
 - Advanced Python Development
