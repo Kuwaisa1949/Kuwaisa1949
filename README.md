@@ -1,6 +1,6 @@
 # Kuwaisa Yaqoob
 
-**Applied Chemistry Student | Generative AI Enthusiast**
+**Applied Chemistry Student | Python-FastAPI | Generative AI Enthusiast**
 
 Exploring the intersection of science, programming and technology.
 
