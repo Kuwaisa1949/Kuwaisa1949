@@ -67,13 +67,5 @@ I enjoy learning through practical projects and exploring how computational tool
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kuwaisa1949&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuwaisa1949&layout=compact&theme=transparent&hide_border=true)
-
----
-
 **Learning through curiosity. Building through practice.**
 
