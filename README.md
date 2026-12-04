@@ -27,32 +27,33 @@ I enjoy building Python applications, experimenting with Generative AI, and deve
 
 **Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,html,css,js](https://skillicons.dev/icons?i=python,html,css,js)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Frameworks & Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,sqlite,git,github,vscode](https://skillicons.dev/icons?i=fastapi,sqlite,git,github,vscode)" />
-\</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 **AI & Data Technologies**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge\&logo=pinecone\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge](https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-\</p>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0A66C2?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-4B8BBE?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6C5CE7?style=flat-square)
 
-**Additional Tools & AI Skills**
+**Other Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/Embeddings-4B8BBE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge" />
-</p>
----
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
 
 ## 🚀 Featured Projects
 
