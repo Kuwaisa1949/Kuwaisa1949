@@ -4,7 +4,10 @@
 
 Exploring the intersection of science, programming and technology.
 
-[GitHub](https://github.com/Kuwaisa1949) | [Repositories](https://github.com/Kuwaisa1949?tab=repositories)
+[GitHub](https://github.com/Kuwaisa1949) 
+
+[Repositories](https://github.com/Kuwaisa1949?tab=repositories)
+
 
 ---
 
